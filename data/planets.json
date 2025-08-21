@@ -1,0 +1,82 @@
+[
+  {
+    "name": "Mercury",
+    "image": "images/mercury.png",
+    "description": "Mercury is the closest planet to the Sun and the smallest in the Solar System. It has no atmosphere, causing drastic temperature changes. Its surface is heavily cratered, resembling Earth's Moon. Despite being closest to the Sun, it's not the hottest. It has no natural satellites.",
+    "wiki": "https://en.wikipedia.org/wiki/Mercury_(planet)",
+    "rotation": "58.6 days",
+    "revolution": "88 days",
+    "radius": "2,439.7 km",
+    "temperature": "167°C"
+  },
+  {
+    "name": "Venus",
+    "image": "images/venus.png",
+    "description": "Venus is known for its thick, toxic atmosphere and extreme surface temperatures. It rotates in the opposite direction to most planets. Its surface has volcanoes and vast plains. Venus experiences a runaway greenhouse effect, making it the hottest planet. A day on Venus is longer than its year.",
+    "wiki": "https://en.wikipedia.org/wiki/Venus",
+    "rotation": "243 days",
+    "revolution": "224.7 days",
+    "radius": "6,051.8 km",
+    "temperature": "464°C"
+  },
+  {
+    "name": "Earth",
+    "image": "images/earth.png",
+    "description": "Earth is the third planet from the Sun and the only one known to support life. 71% of its surface is covered in water. It has a magnetic field and one natural satellite: the Moon.",
+    "wiki": "https://en.wikipedia.org/wiki/Earth",
+    "rotation": "0.99 days",
+    "revolution": "365.26 days",
+    "radius": "6,371 km",
+    "temperature": "16°C"
+  },
+  {
+    "name": "Mars",
+    "image": "images/mars.png",
+    "description": "Mars, the Red Planet, has a thin atmosphere and surface features similar to both Earth and the Moon. It has the tallest volcano and the deepest canyon in the solar system. Mars has polar ice caps and signs of ancient water flow. It has two small moons: Phobos and Deimos.",
+    "wiki": "https://en.wikipedia.org/wiki/Mars",
+    "rotation": "1.03 days",
+    "revolution": "687 days",
+    "radius": "3,389.5 km",
+    "temperature": "-63°C"
+  },
+  {
+    "name": "Jupiter",
+    "image": "images/jupiter.png",
+    "description": "Jupiter is the largest planet in our Solar System with a massive magnetic field. It has at least 79 moons and features a massive storm called the Great Red Spot. It’s a gas giant with no solid surface. Jupiter emits more heat than it receives from the Sun.",
+    "wiki": "https://en.wikipedia.org/wiki/Jupiter",
+    "rotation": "0.41 days",
+    "revolution": "11.86 years",
+    "radius": "69,911 km",
+    "temperature": "-108°C"
+  },
+  {
+    "name": "Saturn",
+    "image": "images/saturn.png",
+    "description": "Saturn is famous for its beautiful ring system. It is a gas giant mostly made of hydrogen and helium, and has over 80 known moons including Titan. Its rings are composed of ice, rock, and dust. Saturn is the least dense planet — it could float in water.",
+    "wiki": "https://en.wikipedia.org/wiki/Saturn",
+    "rotation": "0.45 days",
+    "revolution": "29.5 years",
+    "radius": "58,232 km",
+    "temperature": "-139°C"
+  },
+  {
+    "name": "Uranus",
+    "image": "images/uranus.png",
+    "description": "Uranus has a blue-green hue due to methane in its atmosphere. It rotates on its side, making its seasons extreme. It's the coldest planet in our solar system. Uranus has faint rings and 27 known moons. It was the first planet discovered with a telescope.",
+    "wiki": "https://en.wikipedia.org/wiki/Uranus",
+    "rotation": "0.72 days",
+    "revolution": "84 years",
+    "radius": "25,362 km",
+    "temperature": "-195°C"
+  },
+  {
+    "name": "Neptune",
+    "image": "images/neptune.png",
+    "description": "Neptune is the farthest known planet, with supersonic winds and a dark, stormy atmosphere. It has 14 known moons and faint rings composed of ice particles. Its largest moon, Triton, orbits in the opposite direction. Neptune appears blue due to methane absorption.",
+    "wiki": "https://en.wikipedia.org/wiki/Neptune",
+    "rotation": "0.67 days",
+    "revolution": "164.8 years",
+    "radius": "24,622 km",
+    "temperature": "-200°C"
+  }
+]

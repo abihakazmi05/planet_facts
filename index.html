@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Planet Explorer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- 🌌 Header -->
+  <header>
+    <div class="header-container">
+      <div class="logo">The Planets</div>
+      <nav class="planet-nav">
+        <a href="#">Mercury</a>
+        <a href="#">Venus</a>
+        <a href="#" class="active">Earth</a>
+        <a href="#">Mars</a>
+        <a href="#">Jupiter</a>
+        <a href="#">Saturn</a>
+        <a href="#">Uranus</a>
+        <a href="#">Neptune</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 🌍 Planet Image & Info -->
+  <section class="planet-hero">
+    <img src="images/earth.png" alt="Earth Image" class="planet-image" />
+
+    <div class="planet-info">
+      <h2>Earth</h2>
+      <p class="planet-description">
+        Earth is the third planet from the Sun and the only astronomical object known to harbor life.
+        About 71% of Earth's surface is water-covered, mostly by oceans. The remaining 29% consists of continents and islands.
+        <br />
+        Earth's atmosphere is rich in nitrogen and oxygen, supporting a diverse ecosystem of life forms.
+      </p>
+      <small>
+        Source:
+        <a href="https://en.wikipedia.org/wiki/Earth" target="_blank" class="wiki-link">
+          Wikipedia <span class="link-icon">🔗</span>
+        </a>
+      </small>
+
+      <!-- 🔽 Vertical Tabs -->
+      <div class="vertical-tabs">
+        <button data-tab="overview">Overview</button>
+        <button data-tab="structure">Internal Structure</button>
+        <button data-tab="geology">Surface Geology</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 📊 Stat Boxes -->
+  <section class="stats-grid">
+    <div class="stat-box">
+      <h4>Rotation Time</h4>
+      <p>0.99 days</p>
+    </div>
+    <div class="stat-box">
+      <h4>Revolution Time</h4>
+      <p>365.26 days</p>
+    </div>
+    <div class="stat-box">
+      <h4>Radius</h4>
+      <p>6371 km</p>
+    </div>
+    <div class="stat-box">
+      <h4>Average Temp.</h4>
+      <p>16°C</p>
+    </div>
+  </section>
+
+  <!-- 📂 Dynamic Tab Sections -->
+  <main>
+    <section id="structure" class="tab">
+      <h2>Internal Structure</h2>
+      <p>Details about the core, mantle and layers of the planet.</p>
+    </section>
+
+    <section id="geology" class="tab">
+      <h2>Surface Geology</h2>
+      <p>Images and descriptions of geological features.</p>
+      <img src="planet-geology.jpg" alt="Surface of planet" />
+    </section>
+  </main>
+
+  <!-- 📜 Script -->
+  <script src="script.js"></script>
+</body>
+</html>

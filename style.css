@@ -1,0 +1,194 @@
+/* 🌌 General Styling */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #070724;
+  color: #fff;
+  margin: 0;
+  padding: 0;
+}
+
+/* 🛰️ Header */
+header {
+  background-color: #1c1c2e;
+  padding: 1.5em 2em;
+}
+
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.logo {
+  font-size: 2em;
+  font-weight: bold;
+  color: #fff;
+}
+
+.planet-nav {
+  display: flex;
+  gap: 1.5em;
+  flex-wrap: wrap;
+}
+
+.planet-nav a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 1em;
+  padding-bottom: 4px;
+  transition: border-color 0.3s;
+}
+
+.planet-nav a:hover {
+  border-bottom: 2px solid #fff;
+}
+
+.planet-nav a.active {
+  border-bottom: 2px solid #00aaff;
+  font-weight: bold;
+  color: #00aaff;
+}
+
+/* 🌍 Hero Section (Image + Info) */
+.planet-hero {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 2em;
+  padding: 2em;
+  flex-wrap: wrap;
+}
+
+.planet-image {
+  width: 500px;
+  height: auto;
+  border-radius: 50%;
+  margin-left: 100px;
+  box-shadow: 0 0 25px rgba(0, 255, 255, 0.3);
+}
+
+.planet-info {
+  max-width: 500px;
+  margin-left: 200px;
+}
+
+.planet-info h2 {
+  font-size: 3em;
+  margin-bottom: 0.5em;
+  color: #fff;
+}
+
+.planet-info p {
+  font-size: 1em;
+  line-height: 1.6;
+  margin-bottom: 0.5em;
+}
+
+.planet-info small {
+  color: #ccc;
+  font-size: 0.9em;
+}
+
+/* 🔗 Wikipedia Link */
+.wiki-link {
+  color: #00aaff;
+  text-decoration: underline;
+  font-weight: 500;
+}
+
+.wiki-link:hover {
+  color: #fff;
+}
+
+.link-icon {
+  margin-left: 4px;
+}
+
+/* 📌 Vertical Tabs */
+.vertical-tabs {
+  margin-top: 1em;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75em;
+}
+
+.vertical-tabs button {
+  background-color: transparent;
+  border: 2px solid #fff;
+  color: #fff;
+  padding: 10px 16px;
+  font-size: 1em;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-align: left;
+  width: fit-content;
+}
+
+.vertical-tabs button:hover {
+  background-color: #fff;
+  color: #070724;
+}
+
+/* 📊 Stats Grid */
+.stats-grid {
+  display: flex;
+  justify-content: space-between;
+  gap: 1em;
+  flex-wrap: nowrap;
+  padding: 2em;
+  overflow-x: auto;
+}
+
+.stat-box {
+  flex: 1 1 22%;
+  background-color: #1c1c2e;
+  border: 1px solid #444;
+  border-radius: 10px;
+  padding: 0.7em 1em;
+  text-align: center;
+  box-shadow: 0 0 10px rgba(0, 255, 255, 0.1);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  min-width: 0;
+}
+
+.stat-box h4 {
+  font-size: 0.75em;
+  color: #aaa;
+  margin: 0 0 0.5em 0;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  text-align: center;
+}
+
+.stat-box p {
+  font-size: 2em;
+  font-weight: bold;
+  color: #fff;
+  margin: 0;
+}
+
+/* 🧪 Tab Sections */
+.tab {
+  display: none;
+  padding: 2em;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.tab.active {
+  display: block;
+}
+
+/* 🌋 Surface Geology Image */
+#geology img {
+  margin-top: 1em;
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+}
